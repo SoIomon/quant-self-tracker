@@ -1,0 +1,33 @@
+# 凭据
+.env
+.env.local
+*.token.json
+.mi_fitness_token.json
+
+# 个人数据（仅保留示例，原始数据不入库）
+data/
+out/
+*.csv
+mi_*.json
+!stats.example.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.python-version
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 真实统计与发布草稿（不入开源仓库）
+stats.json
+xhs_post.md

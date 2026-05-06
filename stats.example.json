@@ -1,0 +1,46 @@
+{
+  "weight": {
+    "first_date": "2023-07-31",
+    "last_date": "2026-05-06",
+    "first_kg": 90.0,
+    "last_kg": 85.8,
+    "peak_kg": 98.8,
+    "peak_date": "2025-02-18",
+    "lowest_kg": 85.4,
+    "lowest_date": "2026-05-01",
+    "drop_total_kg": 4.2,
+    "drop_from_peak_kg": 13.0,
+    "days_from_peak": 442,
+    "bmi_first": 32.04,
+    "bmi_last": 29.3,
+    "bf_first": 31.4,
+    "bf_last": 27.5,
+    "muscle_first": 63.2,
+    "muscle_last": 58.9,
+    "n_records": 193
+  },
+  "sleep": {
+    "first_date": "2025-11-08",
+    "last_date": "2026-05-06",
+    "n_total": 271,
+    "n_valid": 212,
+    "avg_duration_min": 350.8,
+    "avg_deep_min": 125.3,
+    "avg_rem_min": 99.0,
+    "avg_awake_min": 12.7,
+    "avg_hr_bpm": 58.4,
+    "avg_spo2_pct": 95.3,
+    "early_30d_avg_min": 349.3,
+    "late_30d_avg_min": 338.3
+  },
+  "steps": {
+    "first_date": "2025-11-07",
+    "last_date": "2026-05-06",
+    "n_days": 181,
+    "avg_daily": 11240,
+    "max_day": 54552,
+    "max_day_date": "2026-05-04",
+    "days_over_10k": 85,
+    "days_over_10k_pct": 47.0
+  }
+}
